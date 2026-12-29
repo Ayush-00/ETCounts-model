@@ -1,0 +1,10 @@
+torch
+torchvision
+transformers==4.40.1
+accelerate
+decord
+einops
+timm
+sentencepiece
+numpy<2
+Pillow
